@@ -1,0 +1,222 @@
+.ytls-panel .ytls-item { position: relative; }
+.ytls-panel .ytls-line, .ytls-panel .ytls-lesson-quote { user-select: text; }
+.ytls-panel .ytls-cue-actions {
+  position: absolute;
+  z-index: 1;
+  inset-block-start: 3px;
+  inset-inline-end: 6px;
+  display: flex;
+  gap: 4px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 120ms ease-out;
+}
+.ytls-panel .ytls-item:hover > .ytls-cue-actions,
+.ytls-panel .ytls-item:focus-within > .ytls-cue-actions,
+.ytls-panel .ytls-cue[aria-current="true"] + .ytls-cue-actions { opacity: 1; visibility: visible; }
+.ytls-panel .ytls-cue-actions button {
+  min-height: 20px;
+  padding: 1px 7px;
+  border: 1px solid color-mix(in srgb, var(--ytls-accent) 24%, transparent);
+  border-radius: 20px;
+  background: var(--ytls-surface);
+  color: var(--ytls-accent);
+  font-family: inherit;
+  font-weight: 550;
+  font-size: 11px;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.ytls-panel .ytls-cue-actions button:hover { background: var(--ytls-tint); }
+.ytls-panel[data-lesson-open] > :not(.ytls-lesson) { display: none !important; }
+.ytls-panel .ytls-lesson {
+  display: flex;
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 0;
+  flex-direction: column;
+}
+.ytls-panel .ytls-lesson-nav, .ytls-panel .ytls-lesson-actions {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 14px;
+}
+.ytls-panel .ytls-lesson-nav {
+  min-height: 46px;
+  border-bottom: 1px solid var(--ytls-line);
+  background: var(--ytls-header);
+}
+.ytls-panel .ytls-lesson-back, .ytls-panel .ytls-lesson-replay,
+.ytls-panel .ytls-lesson-continue, .ytls-panel .ytls-lesson-focus,
+.ytls-panel .ytls-lesson-retry {
+  appearance: none;
+  border: 0;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 550;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.ytls-panel .ytls-lesson-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 4px;
+  background: transparent;
+  color: var(--ytls-ink);
+}
+.ytls-panel .ytls-lesson-back::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 0 1.5px 1.5px;
+  transform: rotate(45deg);
+}
+.ytls-panel .ytls-lesson-time {
+  font: 500 11px/1.4 ui-monospace, Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+  color: var(--ytls-muted);
+}
+.ytls-panel .ytls-lesson-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  padding: 18px clamp(12px, 5cqw, 22px) 16px;
+}
+.ytls-panel .ytls-lesson-heading {
+  margin: 0 0 8px;
+  color: var(--ytls-accent);
+  font-size: 12px;
+  font-weight: 650;
+  line-height: 1.5;
+}
+.ytls-panel .ytls-lesson-meaning {
+  margin: 0;
+  color: var(--ytls-ink);
+  font-size: clamp(16px, 4.75cqw, 19px);
+  font-weight: 550;
+  line-height: 1.6;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.ytls-panel .ytls-lesson[data-state="loading"] .ytls-lesson-meaning,
+.ytls-panel .ytls-lesson[data-state="error"] .ytls-lesson-meaning {
+  color: var(--ytls-muted);
+  font-size: 14px;
+  font-weight: 400;
+}
+.ytls-panel .ytls-lesson-quote {
+  margin: 16px 0 0;
+  padding: 0 0 0 12px;
+  border-inline-start: 2px solid var(--ytls-line);
+  color: var(--ytls-ink);
+  font-size: 15px;
+  font-weight: 450;
+  line-height: 1.52;
+  text-align: start;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.ytls-panel .ytls-lesson-quote ::selection,
+.ytls-panel .ytls-line::selection, .ytls-panel .ytls-lesson-quote::selection {
+  background: #b9d1f8;
+  color: #111c2b;
+}
+.ytls-panel .ytls-lesson-mark {
+  color: var(--ytls-ink);
+  background: var(--ytls-tint);
+  text-decoration: underline;
+  text-decoration-color: var(--ytls-accent);
+  text-underline-offset: .16em;
+}
+.ytls-panel .ytls-lesson-selection { min-height: 30px; margin: 5px 0 12px; }
+.ytls-panel .ytls-lesson-focus-hint { color: var(--ytls-muted); font-size: 11px; }
+.ytls-panel .ytls-lesson-focus, .ytls-panel .ytls-lesson-retry {
+  padding: 4px 8px;
+  background: var(--ytls-tint);
+  color: var(--ytls-accent);
+  font-size: 12px;
+}
+.ytls-panel .ytls-lesson-retry { margin-top: 8px; }
+.ytls-panel .ytls-lesson-details { margin: 0; border-top: 1px solid var(--ytls-line); }
+.ytls-panel .ytls-lesson-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 1px;
+  color: var(--ytls-ink);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.45;
+  list-style: none;
+  cursor: pointer;
+}
+.ytls-panel .ytls-lesson-summary::-webkit-details-marker { display: none; }
+.ytls-panel .ytls-lesson-summary::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  margin-right: 4px;
+  border: solid var(--ytls-muted);
+  border-width: 0 1px 1px 0;
+  transform: rotate(45deg);
+}
+.ytls-panel .ytls-lesson-details[open] > summary::after { transform: rotate(225deg); }
+.ytls-panel .ytls-lesson-summary:focus-visible { outline: 2px solid var(--ytls-accent); outline-offset: -2px; }
+.ytls-panel .ytls-lesson-chunks { margin: 0 0 15px; }
+.ytls-panel .ytls-lesson-phrase, .ytls-panel .ytls-lesson-example {
+  margin: 0;
+  color: var(--ytls-ink);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.ytls-panel .ytls-lesson-explanation, .ytls-panel .ytls-lesson-translation {
+  margin: 3px 0 12px;
+  color: var(--ytls-muted);
+  font-size: 13px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.ytls-panel .ytls-lesson-actions {
+  border-top: 1px solid var(--ytls-line);
+  background: var(--ytls-surface);
+}
+.ytls-panel .ytls-lesson-replay, .ytls-panel .ytls-lesson-continue {
+  min-height: 32px;
+  padding: 6px 11px;
+  white-space: nowrap;
+}
+.ytls-panel .ytls-lesson-replay {
+  border: 1px solid var(--ytls-line);
+  background: transparent;
+  color: var(--ytls-ink);
+}
+.ytls-panel .ytls-lesson-continue {
+  background: var(--ytls-ink);
+  color: var(--ytls-surface);
+}
+.ytls-panel .ytls-lesson-replay:hover, .ytls-panel .ytls-lesson-back:hover { background: var(--ytls-hover); }
+.ytls-panel .ytls-lesson-continue:hover { opacity: .88; }
+
+@container (max-width: 225px) {
+  .ytls-panel .ytls-lesson-actions, .ytls-panel .ytls-lesson-nav { padding-inline: 6px; }
+  .ytls-panel .ytls-lesson-actions { flex-wrap: wrap; }
+  .ytls-panel .ytls-lesson-replay, .ytls-panel .ytls-lesson-continue { min-height: 28px; padding-inline: 7px; font-size: 12px; }
+  .ytls-panel .ytls-cue-actions { inset-inline-end: 1px; gap: 2px; }
+  .ytls-panel .ytls-cue-actions button { padding-inline: 4px; font-size: 10px; }
+}
+@media (prefers-reduced-motion: reduce) { .ytls-panel .ytls-cue-actions { transition: none; } }
+
+.ytls-lesson-selection { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.ytls-lesson-phrase .ytls-mark-control { margin-inline-start: 7px; vertical-align: middle; }
+.ytls-lesson-phrase .ytls-mark-control button { font-size: 11px; padding: 2px 6px; }

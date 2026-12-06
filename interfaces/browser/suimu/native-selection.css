@@ -1,0 +1,31 @@
+[data-ytls-caption-selection] .ytp-caption-window-container .ytp-caption-segment {
+  user-select: text !important;
+  -webkit-user-select: text !important;
+  pointer-events: auto !important;
+  cursor: text !important;
+}
+#ytls-native-selection {
+  max-height: min(320px, 52vh);
+}
+#ytls-native-selection .ytls-word-heading { align-items: flex-start; flex-wrap: nowrap; }
+#ytls-native-selection .ytls-word-heading strong { flex: 1; min-width: 0; }
+#ytls-native-selection button.ytls-native-close {
+  flex: none;
+  border: 0;
+  padding: 0 3px;
+  background: transparent;
+  color: var(--ytls-tip-label);
+  font: 20px/1 sans-serif;
+  cursor: pointer;
+}
+#ytls-native-selection .ytls-native-selection-actions > button {
+  padding: 3px 8px;
+  border: 1px solid var(--ytls-tip-border);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ytls-tip-label);
+  font: 550 12px/1.4 Roboto, Arial, "PingFang SC", sans-serif;
+  cursor: pointer;
+}
+#ytls-native-selection .ytls-native-selection-actions > button:hover { background: var(--ytls-tip-border); }
+#ytls-native-selection button:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }

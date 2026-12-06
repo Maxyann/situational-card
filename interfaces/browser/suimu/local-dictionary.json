@@ -1,0 +1,23 @@
+{
+  "agent": ["n. 按给定目标采取行动的软件智能体"],
+  "agents": {"lemma": "agent", "kinds": "s"},
+  "argument": ["n. 调用工具或函数时传入的参数", "n. 支持某个观点的理由"],
+  "arguments": {"lemma": "argument", "kinds": "s"},
+  "criteria": {"lemma": "criterion", "kinds": "s"},
+  "criterion": ["n. 用来判断结果是否达标的一项标准"],
+  "episode": ["n. 从开始到结束的一轮交互"],
+  "evaluate": ["v. 根据标准判断表现"],
+  "evaluation": ["n. 对表现或结果的评估"],
+  "in practice": ["在实际使用中"],
+  "integration test": ["n. 检查多个组件配合是否正常的集成测试"],
+  "metric": ["n. 用来衡量表现的指标"],
+  "metrics": {"lemma": "metric", "kinds": "s"},
+  "nondeterministic": ["adj. 同样条件下可能得到不同结果的"],
+  "overlap": ["n. 两组内容重合的部分", "v. 部分重合"],
+  "pyramid": ["n. 金字塔，也可指底部宽、顶部窄的分层结构"],
+  "query": ["n. 查询或提出的问题", "v. 查询"],
+  "reasoning": ["n. 根据已有信息推断结论的过程"],
+  "threshold": ["n. 用于区分结果的临界值"],
+  "trajectories": {"lemma": "trajectory", "kinds": "s"},
+  "trajectory": ["n. 智能体完成任务时依次经历的步骤和状态", "n. 物体运动的轨迹"]
+}

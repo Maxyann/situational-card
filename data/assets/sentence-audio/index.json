@@ -1,0 +1,93 @@
+{
+  "sample-vuBvf7ZRKTA-180399/caption": {
+    "videoId": "vuBvf7ZRKTA",
+    "startMs": 176094,
+    "endMs": 180639,
+    "file": "vuBvf7ZRKTA-176094-180639.m4a",
+    "quote": "We have Tier 2: a trajectory-level integration test."
+  },
+  "sample-vuBvf7ZRKTA-182800/caption": {
+    "videoId": "vuBvf7ZRKTA",
+    "startMs": 180685,
+    "endMs": 183700,
+    "file": "vuBvf7ZRKTA-180685-183700.m4a",
+    "quote": "It checks capability and reasoning."
+  },
+  "sample-vuBvf7ZRKTA-242418/caption": {
+    "videoId": "vuBvf7ZRKTA",
+    "startMs": 237614,
+    "endMs": 248399,
+    "file": "vuBvf7ZRKTA-237614-248399.m4a",
+    "quote": "So if a user has an input query, “Order this book, Harry Potter, for me,” you will first check the local library and then check the bookstore."
+  },
+  "sample-vuBvf7ZRKTA-279040/caption": {
+    "videoId": "vuBvf7ZRKTA",
+    "startMs": 273885,
+    "endMs": 284610,
+    "file": "vuBvf7ZRKTA-273885-284610.m4a",
+    "quote": "And this includes, first of all, the sequence of tool calls with their arguments, and, and secondly, the intermediate steps and reasoning."
+  },
+  "sample-vuBvf7ZRKTA-311600/caption": {
+    "videoId": "vuBvf7ZRKTA",
+    "startMs": 311300,
+    "endMs": 315880,
+    "file": "vuBvf7ZRKTA-311300-315880.m4a",
+    "quote": "So now we need to measure the trajectory and the final answer."
+  },
+  "sample-vuBvf7ZRKTA-316320/caption": {
+    "videoId": "vuBvf7ZRKTA",
+    "startMs": 316115,
+    "endMs": 318140,
+    "file": "vuBvf7ZRKTA-316115-318140.m4a",
+    "quote": "But how to set the criteria?"
+  },
+  "sample-vuBvf7ZRKTA-321679/caption": {
+    "videoId": "vuBvf7ZRKTA",
+    "startMs": 318705,
+    "endMs": 322770,
+    "file": "vuBvf7ZRKTA-318705-322770.m4a",
+    "quote": "And here we introduce two key ADK built-in metrics."
+  },
+  "sample-vuBvf7ZRKTA-327440/caption": {
+    "videoId": "vuBvf7ZRKTA",
+    "startMs": 327355,
+    "endMs": 332230,
+    "file": "vuBvf7ZRKTA-327355-332230.m4a",
+    "quote": "And the first metric is the tool trajectory average score."
+  },
+  "sample-vuBvf7ZRKTA-366068/caption": {
+    "videoId": "vuBvf7ZRKTA",
+    "startMs": 360874,
+    "endMs": 365989,
+    "file": "vuBvf7ZRKTA-360874-365989.m4a",
+    "quote": "So when we use it, uh, we need to set the threshold between zero and one."
+  },
+  "sample-vuBvf7ZRKTA-382461/caption": {
+    "videoId": "vuBvf7ZRKTA",
+    "startMs": 375875,
+    "endMs": 386359,
+    "file": "vuBvf7ZRKTA-375875-386359.m4a",
+    "quote": "Under the hood, we use ROUGE-1 to check the word overlap, which combines the precision and recall into a zero-to-one score."
+  },
+  "sample-vuBvf7ZRKTA-403919/caption": {
+    "videoId": "vuBvf7ZRKTA",
+    "startMs": 402705,
+    "endMs": 404915,
+    "file": "vuBvf7ZRKTA-402705-404915.m4a",
+    "quote": "Note that agents are nondeterministic."
+  },
+  "sample-vuBvf7ZRKTA-612448/caption": {
+    "videoId": "vuBvf7ZRKTA",
+    "startMs": 608364,
+    "endMs": 617289,
+    "file": "vuBvf7ZRKTA-608364-617289.m4a",
+    "quote": "In the last episode, we explored what traditional way of testing doesn't work for AI agent and what to measure in agents."
+  },
+  "sample-vuBvf7ZRKTA-625069/caption": {
+    "videoId": "vuBvf7ZRKTA",
+    "startMs": 617724,
+    "endMs": 626049,
+    "file": "vuBvf7ZRKTA-617724-626049.m4a",
+    "quote": "So in today's episode, we make it very practical with a clear testing pyramid and hands-on ADK demos."
+  }
+}

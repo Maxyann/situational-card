@@ -1,0 +1,585 @@
+{
+  "0a6b8f0ae73c": {
+    "translation": "第二层是检查执行轨迹的集成测试。",
+    "parts": [
+      {
+        "text": "We have Tier 2:",
+        "explanation": "Tier 2 指三层测试金字塔中的第二层。"
+      },
+      {
+        "text": "a trajectory-level integration test.",
+        "explanation": "trajectory-level 说明检查的是把多个步骤串起来的执行轨迹。"
+      }
+    ],
+    "translatedParts": [
+      {
+        "text": "We have Tier 2:",
+        "translation": "第二层是"
+      },
+      {
+        "text": "a trajectory-level integration test.",
+        "translation": "检查执行轨迹的集成测试。"
+      }
+    ],
+    "marks": {
+      "trajectory": {
+        "sense": "贯穿多个步骤的执行轨迹",
+        "clue": "trajectory-level 修饰 integration test，表示把多个步骤连起来检查。",
+        "highlight": "执行轨迹"
+      }
+    },
+    "components": {
+      "expressions": [
+        {
+          "text": "integration test",
+          "meaning": "集成测试",
+          "explanation": "把多个组件接在一起，检查它们能否协同完成任务。"
+        }
+      ],
+      "words": [
+        {
+          "term": "integration",
+          "lemma": "integration",
+          "sense": "在这里修饰 test，指把几个组件接在一起。"
+        },
+        {
+          "term": "test",
+          "lemma": "test",
+          "sense": "这里指检验系统行为的一项测试。"
+        }
+      ]
+    }
+  },
+  "e2c632cbbf4a": {
+    "translation": "这项测试检查智能体能做什么，以及它如何推理。",
+    "parts": [
+      {
+        "text": "It checks",
+        "explanation": "It 指上一句的第二层轨迹级集成测试。"
+      },
+      {
+        "text": "capability and reasoning.",
+        "explanation": "这一层要看智能体办不办得到，以及推理是否站得住。"
+      }
+    ],
+    "translatedParts": [
+      {
+        "text": "It checks",
+        "translation": "它检查的是"
+      },
+      {
+        "text": "capability and reasoning.",
+        "translation": "能力与推理"
+      }
+    ],
+    "marks": {
+      "reasoning": {
+        "sense": "多步任务中的推理",
+        "clue": "与 capability 并列，同为第二层要检查的内容",
+        "highlight": "推理"
+      }
+    }
+  },
+  "b0b8fc91b267": {
+    "translation": "比如，用户输入请求“帮我订这本《哈利·波特》”，你会先查本地图书馆，再查书店。",
+    "parts": [
+      {
+        "text": "So if a user has an input query,",
+        "explanation": "假设用户向 BookFinder 提出一条输入请求。"
+      },
+      {
+        "text": "“Order this book, Harry Potter, for me,”",
+        "explanation": "这条 query 的原话：替用户订《哈利·波特》。"
+      },
+      {
+        "text": "you will first check the local library",
+        "explanation": "第一步先查本地图书馆；you 指这个智能体的处理方式。"
+      },
+      {
+        "text": "and then check the bookstore.",
+        "explanation": "第二步再查书店。网购要等这两处都没有书才发生，不是这里的下一步。"
+      }
+    ],
+    "translatedParts": [
+      {
+        "text": "So if a user has an input query,",
+        "translation": "所以，如果用户有一条输入查询"
+      },
+      {
+        "text": "“Order this book, Harry Potter, for me,”",
+        "translation": "“帮我订这本《哈利·波特》”"
+      },
+      {
+        "text": "you will first check the local library",
+        "translation": "你会先查本地图书馆"
+      },
+      {
+        "text": "and then check the bookstore.",
+        "translation": "然后再查书店"
+      }
+    ],
+    "marks": {
+      "query": {
+        "sense": "用户输入的一条请求",
+        "clue": "input query 后面的引号就是这句订书的话",
+        "highlight": "请求"
+      }
+    }
+  },
+  "b4d2f0740378": {
+    "translation": "这首先包括工具调用的顺序及其参数，其次还包括中间步骤和推理。",
+    "parts": [
+      {
+        "text": "And this includes,",
+        "explanation": "this 回指刚定义过的 trajectory，也就是完成任务的整段执行过程。"
+      },
+      {
+        "text": "first of all, the sequence of tool calls with their arguments,",
+        "explanation": "先看调用了哪些工具、顺序如何，以及每次调用时具体传入了什么。their 指前面的 tool calls。"
+      },
+      {
+        "text": "and, and secondly, the intermediate steps and reasoning.",
+        "explanation": "讲者重复了一次 and，接着用 secondly 开始列第二项。"
+      }
+    ],
+    "translatedParts": [
+      {
+        "text": "And this includes,",
+        "translation": "这个过程包括，"
+      },
+      {
+        "text": "first of all, the sequence of tool calls with their arguments,",
+        "translation": "首先是工具调用的顺序和每次传入的参数，"
+      },
+      {
+        "text": "and, and secondly, the intermediate steps and reasoning.",
+        "translation": "其次是中间的步骤和推理。"
+      }
+    ],
+    "marks": {
+      "arguments": {
+        "sense": "工具调用带去的参数",
+        "clue": "紧接 tool calls，their 回指这些调用",
+        "highlight": "参数"
+      }
+    }
+  },
+  "ec093cb8cd78": {
+    "translation": "所以现在，我们要衡量智能体的执行轨迹和最终答案。",
+    "parts": [
+      {
+        "text": "So now",
+        "explanation": "接上 BookFinder 的例子，转入怎么评测。"
+      },
+      {
+        "text": "we need to measure",
+        "explanation": "这两项都要拿来量化、比较。"
+      },
+      {
+        "text": "the trajectory",
+        "explanation": "the 回指前面定义过的执行轨迹。找书的例子里，走哪几步取决于前面有没有找到书。"
+      },
+      {
+        "text": "and the final answer.",
+        "explanation": "与轨迹并列的另一项，即最后给出的回答。"
+      }
+    ],
+    "translatedParts": [
+      {
+        "text": "So now",
+        "translation": "所以现在"
+      },
+      {
+        "text": "we need to measure",
+        "translation": "我们需要测量"
+      },
+      {
+        "text": "the trajectory",
+        "translation": "智能体的执行轨迹"
+      },
+      {
+        "text": "and the final answer.",
+        "translation": "和最终答案。"
+      }
+    ],
+    "marks": {
+      "trajectory": {
+        "sense": "智能体完成任务所走的路径",
+        "clue": "前面讲到查书时先查图书馆，再查书店，两处都找不到才网购；这里把走过的路径与最终答案并列衡量。",
+        "highlight": "执行轨迹"
+      }
+    }
+  },
+  "0b08387e5f66": {
+    "translation": "那这些标准要怎么定？",
+    "parts": [
+      {
+        "text": "But",
+        "explanation": "上句刚说要衡量过程和答案，but 接着提出衡量时会遇到的问题。"
+      },
+      {
+        "text": "how to set the criteria?",
+        "explanation": "how to set 问该怎样定。criteria 是 criterion 的复数；接下来讲者用两个指标说明如何判断测试是否通过。"
+      }
+    ],
+    "translatedParts": [
+      {
+        "text": "But",
+        "translation": "可是，"
+      },
+      {
+        "text": "how to set the criteria?",
+        "translation": "该怎么定这些评判标准呢？"
+      }
+    ],
+    "marks": {
+      "criteria": {
+        "sense": "一组通过标准",
+        "clue": "紧接在要同时衡量轨迹和最终回答之后，后面用两个指标来定",
+        "highlight": "标准"
+      }
+    },
+    "components": {
+      "expressions": [
+        {
+          "text": "set the criteria",
+          "meaning": "设定评判标准",
+          "explanation": "set 指明确规定；criteria 指接下来要据以判断结果的标准。"
+        }
+      ],
+      "words": [
+        {
+          "term": "set",
+          "lemma": "set",
+          "sense": "这里指事先决定并明确规定。"
+        },
+        {
+          "term": "the",
+          "lemma": "the",
+          "sense": "特指对话双方正在讨论的事物。"
+        },
+        {
+          "term": "criteria",
+          "lemma": "criterion",
+          "sense": "用来判断是否达标的各项标准。"
+        }
+      ]
+    }
+  },
+  "b05a5422e721": {
+    "translation": "这里介绍 ADK 自带的两个关键指标。",
+    "parts": [
+      {
+        "text": "And here we introduce",
+        "explanation": "接上一句：轨迹和最终回答都要衡量，于是问标准怎么定。"
+      },
+      {
+        "text": "two key ADK built-in metrics.",
+        "explanation": "metrics 是复数。这两个是工具调用轨迹平均分，以及后面要讲的回答匹配分，用来定通过标准。"
+      }
+    ],
+    "translatedParts": [
+      {
+        "text": "And here we introduce",
+        "translation": "这里介绍"
+      },
+      {
+        "text": "two key ADK built-in metrics.",
+        "translation": "ADK 自带的两个关键指标。"
+      }
+    ],
+    "marks": {
+      "metrics": {
+        "sense": "多项指标",
+        "clue": "two key … built-in，一次引出两个，不是单个指标",
+        "highlight": "指标"
+      }
+    }
+  },
+  "09121a83d9d2": {
+    "translation": "第一个指标是工具调用轨迹平均分。",
+    "parts": [
+      {
+        "text": "And the first metric",
+        "explanation": "metric 是单数，指两项内置指标里的第一项，不是矩阵 matrix。"
+      },
+      {
+        "text": "is the tool trajectory average score.",
+        "explanation": "这个指标把实际调用的工具及其先后顺序与预期的调用序列作比较。"
+      }
+    ],
+    "translatedParts": [
+      {
+        "text": "And the first metric",
+        "translation": "第一个指标"
+      },
+      {
+        "text": "is the tool trajectory average score.",
+        "translation": "是工具调用轨迹平均分。"
+      }
+    ],
+    "marks": {
+      "metric": {
+        "sense": "一项指标",
+        "clue": "first 表明只是其中一个；后面点名 tool trajectory average score",
+        "highlight": "指标"
+      }
+    }
+  },
+  "74fcbe19baea": {
+    "translation": "所以用这个分数时，呃，要把阈值定在 0 和 1 之间。",
+    "parts": [
+      {
+        "text": "So when we use it,",
+        "explanation": "it 指刚介绍的工具调用轨迹平均分。讲者接下来给这个分数定通过线。"
+      },
+      {
+        "text": "uh,",
+        "explanation": "口语停顿，不增加意思。"
+      },
+      {
+        "text": "we need to set the threshold",
+        "explanation": "threshold 是通过线：实际分数达到它才算这项通过。"
+      },
+      {
+        "text": "between zero and one.",
+        "explanation": "这条线取 0 到 1。前文说设成 1 必须完全一致，设成 0 则完全不同也能过。"
+      }
+    ],
+    "translatedParts": [
+      {
+        "text": "So when we use it,",
+        "translation": "所以用这个分数时，"
+      },
+      {
+        "text": "uh,",
+        "translation": "呃，"
+      },
+      {
+        "text": "we need to set the threshold",
+        "translation": "要把阈值定"
+      },
+      {
+        "text": "between zero and one.",
+        "translation": "在 0 和 1 之间。"
+      }
+    ],
+    "marks": {
+      "threshold": {
+        "sense": "通过阈值",
+        "clue": "between zero and one；上文 1 为完全一致才过，0 为完全不同也能过",
+        "highlight": "阈值"
+      }
+    }
+  },
+  "fe1b18d04299": {
+    "translation": "在内部算法里，我们用 ROUGE-1 检查词语重叠，并把查准率和查全率合成一个 0 到 1 的分数。",
+    "parts": [
+      {
+        "text": "Under the hood,",
+        "explanation": "指评分在系统内部怎么算，不是屏幕上那句最终回答本身。"
+      },
+      {
+        "text": "we use ROUGE-1",
+        "explanation": "ROUGE-1 按单个词（unigram）是否相同来比较，不按整句或词序。"
+      },
+      {
+        "text": "to check the word overlap,",
+        "explanation": "overlap 在这里是名词，指实际回答和预期回答在用词上的重合。"
+      },
+      {
+        "text": "which combines the precision and recall",
+        "explanation": "which 指 ROUGE-1。precision 是查准率，recall 是查全率。"
+      },
+      {
+        "text": "into a zero-to-one score.",
+        "explanation": "两项合成一个落在 0 到 1 的分数，用来表示回答有多接近。"
+      }
+    ],
+    "translatedParts": [
+      {
+        "text": "Under the hood,",
+        "translation": "在内部算法里，"
+      },
+      {
+        "text": "we use ROUGE-1",
+        "translation": "我们用 ROUGE-1"
+      },
+      {
+        "text": "to check the word overlap,",
+        "translation": "检查词语重叠，"
+      },
+      {
+        "text": "which combines the precision and recall",
+        "translation": "并把查准率和查全率"
+      },
+      {
+        "text": "into a zero-to-one score.",
+        "translation": "合成一个 0 到 1 的分数。"
+      }
+    ],
+    "marks": {
+      "overlap": {
+        "sense": "用词重合",
+        "clue": "紧挨着 ROUGE-1，以及 precision、recall 合成的 0 到 1 分数",
+        "highlight": "重叠"
+      }
+    },
+    "components": {
+      "expressions": [
+        {
+          "text": "word overlap",
+          "meaning": "用词重合",
+          "explanation": "比较两段文本时，用它说明双方用了多少相同的词。"
+        }
+      ],
+      "words": [
+        {
+          "term": "word",
+          "lemma": "word",
+          "sense": "一个词，在这里表示比较文本的单位。"
+        },
+        {
+          "term": "overlap",
+          "lemma": "overlap",
+          "sense": "两个集合或文本里共有的部分。"
+        }
+      ]
+    }
+  },
+  "15f9aa5eef23": {
+    "translation": "请注意，智能体是非确定性的。",
+    "parts": [
+      {
+        "text": "Note that",
+        "explanation": "提醒观众留意后面这句话对评分的限制。"
+      },
+      {
+        "text": "agents are nondeterministic.",
+        "explanation": "agents 指被评测的智能体；同样的任务，每次走法和回答都可能不同。"
+      }
+    ],
+    "translatedParts": [
+      {
+        "text": "Note that",
+        "translation": "请注意，"
+      },
+      {
+        "text": "agents are nondeterministic.",
+        "translation": "智能体是非确定性的。"
+      }
+    ],
+    "marks": {
+      "nondeterministic": {
+        "sense": "结果不固定",
+        "clue": "紧接回答匹配分，说明不要轻易要求满分，除非温度接近 0",
+        "highlight": "非确定性"
+      }
+    }
+  },
+  "6e9d9fa80825": {
+    "translation": "上一集里，我们探讨了哪些传统测试方法不适用于智能体，以及评估智能体时该衡量哪些方面。",
+    "parts": [
+      {
+        "text": "In the last episode,",
+        "explanation": "last episode 指这个系列的上一集，不是本集。"
+      },
+      {
+        "text": "we explored what traditional way of testing doesn't work for AI agent",
+        "explanation": "what 引出上一集讨论的问题：哪些传统测试方法用在智能体身上会失效。这里保留原字幕的口语形式。"
+      },
+      {
+        "text": "and what to measure in agents.",
+        "explanation": "上一集的后半：该测量智能体系统的哪些部分。"
+      }
+    ],
+    "translatedParts": [
+      {
+        "text": "In the last episode,",
+        "translation": "在上一集里，"
+      },
+      {
+        "text": "we explored what traditional way of testing doesn't work for AI agent",
+        "translation": "我们探讨了哪些传统测试方法不适用于智能体"
+      },
+      {
+        "text": "and what to measure in agents.",
+        "translation": "以及该衡量智能体的哪些方面。"
+      }
+    ],
+    "marks": {
+      "episode": {
+        "sense": "系列中的一集",
+        "clue": "讲者回顾上一集讲过的两个问题，随后用 today’s episode 转到这一集。",
+        "highlight": "上一集"
+      }
+    }
+  },
+  "6c2bbd6848ea": {
+    "translation": "所以在今天这一集里，我们用清晰的测试金字塔，再加上亲手操作的 ADK 演示，把内容做得非常实用。",
+    "parts": [
+      {
+        "text": "So in today's episode,",
+        "explanation": "today's episode 指正在看的这一集，用来收束上下两集。"
+      },
+      {
+        "text": "we make it very practical",
+        "explanation": "it 指智能体评测；把前面的理论做成能动手做的事。"
+      },
+      {
+        "text": "with a clear testing pyramid",
+        "explanation": "testing pyramid 就是本集讲的三层测试金字塔。"
+      },
+      {
+        "text": "and hands-on ADK demos.",
+        "explanation": "hands-on 指亲手操作；ADK 是用来跑测试的 Agent Development Kit。"
+      }
+    ],
+    "translatedParts": [
+      {
+        "text": "So in today's episode,",
+        "translation": "所以在今天这一集里，"
+      },
+      {
+        "text": "we make it very practical",
+        "translation": "我们把它做得非常实用"
+      },
+      {
+        "text": "with a clear testing pyramid",
+        "translation": "用清晰的测试金字塔"
+      },
+      {
+        "text": "and hands-on ADK demos.",
+        "translation": "再加上亲手操作的 ADK 演示。"
+      }
+    ],
+    "marks": {
+      "pyramid": {
+        "sense": "分层框架",
+        "clue": "与 hands-on ADK demos 并列，指这套清晰的测试分层",
+        "highlight": "金字塔"
+      }
+    },
+    "components": {
+      "expressions": [
+        {
+          "text": "testing pyramid",
+          "meaning": "测试金字塔",
+          "explanation": "一种按覆盖范围把各类测试分层的模型。"
+        }
+      ],
+      "words": [
+        {
+          "term": "testing",
+          "lemma": "testing",
+          "sense": "为检查行为是否符合预期而进行的测试活动。"
+        },
+        {
+          "term": "pyramid",
+          "lemma": "pyramid",
+          "sense": "金字塔，也用来比喻底部宽、上部窄的层次结构。"
+        }
+      ]
+    }
+  }
+}

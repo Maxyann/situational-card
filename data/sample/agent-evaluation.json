@@ -1,0 +1,218 @@
+{
+  "source": {
+    "title": "How to evaluate agents in practice",
+    "channel": "Google Cloud Tech",
+    "videoId": "vuBvf7ZRKTA",
+    "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA"
+  },
+  "scenes": [
+    {
+      "sceneId": "0a6b8f0ae73c",
+      "previewId": "4814c48adc57",
+      "term": "trajectory",
+      "headword": "trajectory",
+      "startMs": 180399,
+      "endMs": null,
+      "cue": "We have tier two trajectory level her integration test.",
+      "gloss": "本地词典：n. 轨道\nn. 弹道\nn. 轨线\n[化] 轨道",
+      "contextGloss": "",
+      "frame": {
+        "kind": "video-frame",
+        "atMs": 180400,
+        "localPath": "assets/review-images/vuBvf7ZRKTA-0a6b8f0ae73c.jpg"
+      }
+    },
+    {
+      "sceneId": "e2c632cbbf4a",
+      "previewId": "8c7c8784860e",
+      "term": "reasoning",
+      "headword": "reasoning",
+      "startMs": 182800,
+      "endMs": 187279,
+      "cue": "and reasoning.",
+      "gloss": "本地词典：n. 推论\nn. 推理\nn. 论证\n[化] 推理\nreason（现在分词） · n. 理由\nreason（现在分词） · n. 原因\nreason（现在分词） · n. 理智",
+      "contextGloss": "",
+      "frame": {
+        "kind": "video-frame",
+        "atMs": 184167,
+        "localPath": "assets/review-images/vuBvf7ZRKTA-e2c632cbbf4a.jpg"
+      }
+    },
+    {
+      "sceneId": "b0b8fc91b267",
+      "previewId": "bacdb8fa3471",
+      "term": "query",
+      "headword": "query",
+      "startMs": 242418,
+      "endMs": null,
+      "cue": "So if a user has input query, order this book Harry Potter for",
+      "gloss": "本地词典：n. 疑问\nn. 疑问号\nn. 质问\nn. 查询\nv. 询问\nv. 质问\n[计] 查询",
+      "contextGloss": "",
+      "frame": {
+        "kind": "video-frame",
+        "atMs": 242733,
+        "localPath": "assets/review-images/vuBvf7ZRKTA-b0b8fc91b267.jpg"
+      }
+    },
+    {
+      "sceneId": "b4d2f0740378",
+      "previewId": "0e36ea6af489",
+      "term": "arguments",
+      "headword": "argument",
+      "startMs": 279040,
+      "endMs": 283679,
+      "cue": "with their arguments",
+      "gloss": "参数",
+      "contextGloss": "参数",
+      "frame": {
+        "kind": "video-frame",
+        "atMs": 280100,
+        "localPath": "assets/review-images/vuBvf7ZRKTA-b4d2f0740378.jpg"
+      }
+    },
+    {
+      "sceneId": "ec093cb8cd78",
+      "previewId": "24330aa18012",
+      "term": "trajectory",
+      "headword": "trajectory",
+      "startMs": 311600,
+      "endMs": 316320,
+      "cue": "So now we need to measure the trajectory",
+      "gloss": "推理过程",
+      "contextGloss": "推理过程",
+      "frame": {
+        "kind": "video-frame",
+        "atMs": 311800,
+        "localPath": "assets/review-images/vuBvf7ZRKTA-ec093cb8cd78.jpg"
+      }
+    },
+    {
+      "sceneId": "0b08387e5f66",
+      "previewId": "2e265fc666ef",
+      "term": "criteria",
+      "headword": "criterion",
+      "startMs": 316320,
+      "endMs": 321679,
+      "cue": "But how to set the criteria?",
+      "gloss": "本地词典：pl. 标准\n[计] 条件\ncriterion（复数） · n. 标准\ncriterion（复数） · n. 准则\ncriterion（复数） · n. 规范",
+      "contextGloss": "",
+      "frame": {
+        "kind": "video-frame",
+        "atMs": 318500,
+        "localPath": "assets/review-images/vuBvf7ZRKTA-0b08387e5f66.jpg"
+      }
+    },
+    {
+      "sceneId": "b05a5422e721",
+      "previewId": "8262769e52c7",
+      "term": "matrix",
+      "headword": "metric",
+      "startMs": 321679,
+      "endMs": 327440,
+      "cue": "built-in matrix. We will use those",
+      "gloss": "多项指标",
+      "contextGloss": "",
+      "frame": {
+        "kind": "video-frame",
+        "atMs": 322800,
+        "localPath": "assets/review-images/vuBvf7ZRKTA-b05a5422e721.jpg"
+      }
+    },
+    {
+      "sceneId": "09121a83d9d2",
+      "previewId": "7f3ebc0659e4",
+      "term": "matrix",
+      "headword": "metric",
+      "startMs": 327440,
+      "endMs": 329919,
+      "cue": "And the first matrix",
+      "gloss": "一项指标",
+      "contextGloss": "评估指标",
+      "frame": {
+        "kind": "video-frame",
+        "atMs": 328233,
+        "localPath": "assets/review-images/vuBvf7ZRKTA-09121a83d9d2.jpg"
+      }
+    },
+    {
+      "sceneId": "74fcbe19baea",
+      "previewId": "a516abfe3c02",
+      "term": "threshold",
+      "headword": "threshold",
+      "startMs": 366068,
+      "endMs": null,
+      "cue": "uh we need to set the threshold between zero and one.",
+      "gloss": "本地词典：n. 门槛\nn. 入口\nn. 开端\nn. 阈\n[计] 阈\n[计] 阈值",
+      "contextGloss": "",
+      "frame": {
+        "kind": "video-frame",
+        "atMs": 366433,
+        "localPath": "assets/review-images/vuBvf7ZRKTA-74fcbe19baea.jpg"
+      }
+    },
+    {
+      "sceneId": "fe1b18d04299",
+      "previewId": "6255d746bab5",
+      "term": "overlap",
+      "headword": "overlap",
+      "startMs": 382461,
+      "endMs": null,
+      "cue": "word overlap which combines the precision",
+      "gloss": "重合度",
+      "contextGloss": "重合度",
+      "frame": {
+        "kind": "video-frame",
+        "atMs": 382467,
+        "localPath": "assets/review-images/vuBvf7ZRKTA-fe1b18d04299.jpg"
+      }
+    },
+    {
+      "sceneId": "15f9aa5eef23",
+      "previewId": "ba423db1055d",
+      "term": "nondeterministic",
+      "headword": "nondeterministic",
+      "startMs": 403919,
+      "endMs": 408880,
+      "cue": "nondeterministic. So we should avoid",
+      "gloss": "非确定性的",
+      "contextGloss": "非确定性的",
+      "frame": {
+        "kind": "video-frame",
+        "atMs": 406167,
+        "localPath": "assets/review-images/vuBvf7ZRKTA-15f9aa5eef23.jpg"
+      }
+    },
+    {
+      "sceneId": "6e9d9fa80825",
+      "previewId": "7ffe649e7554",
+      "term": "episode",
+      "headword": "episode",
+      "startMs": 612448,
+      "endMs": null,
+      "cue": "In the last episode, we explored what traditional way of",
+      "gloss": "本地词典：n. 插曲\nn. 插话\nn. 有趣的事件\nn. 一段情节\n[医] 插话\n[医] 插曲\n[医] 发作",
+      "contextGloss": "",
+      "frame": {
+        "kind": "video-frame",
+        "atMs": 612467,
+        "localPath": "assets/review-images/vuBvf7ZRKTA-6e9d9fa80825.jpg"
+      }
+    },
+    {
+      "sceneId": "6c2bbd6848ea",
+      "previewId": "ae99015428cd",
+      "term": "pyramid",
+      "headword": "pyramid",
+      "startMs": 625069,
+      "endMs": null,
+      "cue": "practical with a clear testing pyramid and hands-on ADK",
+      "gloss": "本地词典：n. 角锥\nn. 金字塔\nv. (使)成金字塔状\nv. (使)渐增\nv. (使)上涨",
+      "contextGloss": "",
+      "frame": {
+        "kind": "video-frame",
+        "atMs": 625833,
+        "localPath": "assets/review-images/vuBvf7ZRKTA-6c2bbd6848ea.jpg"
+      }
+    }
+  ]
+}

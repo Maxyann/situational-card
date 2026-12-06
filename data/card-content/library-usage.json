@@ -1,0 +1,1186 @@
+{
+  "integration": {
+    "ipa": "/ˌɪntəˈɡreɪʃən/",
+    "senses": [
+      {
+        "label": "名词",
+        "register": "名词",
+        "meaning": "在这里修饰 test，指把几个组件接在一起。"
+      }
+    ],
+    "forms": [
+      {
+        "word": "integration",
+        "label": "名词",
+        "meaning": "在这里修饰 test，指把几个组件接在一起。"
+      }
+    ],
+    "family": [],
+    "sources": [
+      {
+        "label": "Google Cloud Tech · 3:00",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=180s"
+      }
+    ],
+    "senseSources": [
+      {
+        "label": "Google Cloud Tech · 3:00",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=180s"
+      }
+    ]
+  },
+  "test": {
+    "ipa": "/tɛst/",
+    "senses": [
+      {
+        "label": "名词",
+        "register": "名词",
+        "meaning": "这里指检验系统行为的一项测试。"
+      }
+    ],
+    "forms": [
+      {
+        "word": "test",
+        "label": "单数",
+        "meaning": "这里指检验系统行为的一项测试。"
+      },
+      {
+        "word": "tests",
+        "label": "复数",
+        "meaning": "这里指检验系统行为的一项测试。"
+      }
+    ],
+    "family": [],
+    "sources": [
+      {
+        "label": "Google Cloud Tech · 3:00",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=180s"
+      }
+    ],
+    "senseSources": [
+      {
+        "label": "Google Cloud Tech · 3:00",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=180s"
+      }
+    ]
+  },
+  "trajectory": {
+    "forms": [
+      {
+        "word": "trajectory",
+        "label": "名词单数",
+        "meaning": "一条运动路线，或一次任务的求解过程。"
+      },
+      {
+        "word": "trajectories",
+        "label": "名词复数",
+        "meaning": "几条路线，或几次任务各自的求解过程。"
+      }
+    ],
+    "family": [],
+    "senses": [
+      {
+        "label": "求解任务的整段过程",
+        "register": "名词 · 智能体评测",
+        "meaning": "智能体为完成任务实际走过的整段路径。讲者举找书为例：先查本地图书馆，再查书店；只有两处都找不到，才会在网上订购。",
+        "phrase": "搭配：measure the trajectory；a trajectory-level integration test"
+      },
+      {
+        "label": "运动轨迹",
+        "register": "名词 · 日常、科学",
+        "meaning": "指物体在空间中经过的路线，如球、火箭的路径。说的是路线，不是评测里的任务过程。",
+        "phrase": "搭配：the trajectory of the ball"
+      },
+      {
+        "label": "发展轨迹、走向",
+        "register": "名词 · 事业、经济等话题",
+        "meaning": "用一条路线比喻职业、公司或经济随时间变化的方向。",
+        "phrase": "自拟：That job changed the trajectory of her career."
+      }
+    ],
+    "sources": [
+      {
+        "label": "随幕离线英汉词库 · 基础数据 ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "senseSources": [
+      {
+        "label": "ADK 评测标准中的轨迹指标",
+        "url": "https://adk.dev/evaluate/criteria/"
+      },
+      {
+        "label": "原视频 5:11 · trajectory",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=311s"
+      },
+      {
+        "label": "原视频 2:56 · trajectory",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=176s"
+      },
+      {
+        "label": "原视频 4:27 · 讲者解释 trajectory 的含义",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=267s"
+      },
+      {
+        "label": "随幕离线英汉词库 · ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "note": "第 2 层的 trajectory-level 说明测试覆盖多个步骤；后面 measure the trajectory 则说明要衡量执行经过。两处都可以点开重听。",
+    "dictionarySenses": [
+      {
+        "label": "n.",
+        "meaning": "轨道"
+      },
+      {
+        "label": "n.",
+        "meaning": "弹道"
+      },
+      {
+        "label": "n.",
+        "meaning": "轨线"
+      },
+      {
+        "label": "词典释义",
+        "meaning": "[化] 轨道"
+      }
+    ],
+    "ipa": "/trəˈdʒɛktəri/"
+  },
+  "reasoning": {
+    "forms": [
+      {
+        "word": "reasoning",
+        "label": "名词，也是 reason 的现在分词",
+        "meaning": "作“推理”或“说理”时通常不可数，一般不加复数。"
+      }
+    ],
+    "family": [
+      {
+        "word": "reason",
+        "label": "名词、动词",
+        "meaning": "一条理由；也可以是推断、讲道理。"
+      },
+      {
+        "word": "reasonable",
+        "label": "形容词",
+        "meaning": "合情理的，或价格等还算合适的。"
+      },
+      {
+        "word": "reasonably",
+        "label": "副词",
+        "meaning": "合理地；也可以表示“还算”。"
+      }
+    ],
+    "senses": [
+      {
+        "label": "推理过程",
+        "register": "名词 · 认知、评测",
+        "meaning": "指根据已有信息一步步得出结论的过程，通常不可数。第二层测试里它与 capability 并列；视频后文又把它和 intermediate steps 放在一起，指最终回应之前的推理。",
+        "phrase": "搭配：intermediate steps and reasoning"
+      },
+      {
+        "label": "判断背后的思路",
+        "register": "名词 · 日常、书面",
+        "meaning": "ask someone to explain their reasoning，是请对方说明怎样从已知信息得出这个判断。",
+        "phrase": "搭配：explain your reasoning"
+      }
+    ],
+    "sources": [
+      {
+        "label": "随幕离线英汉词库 · 基础数据 ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "senseSources": [
+      {
+        "label": "原视频 2:59 · reasoning",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=179s"
+      },
+      {
+        "label": "随幕离线英汉词库 · ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "note": "",
+    "dictionarySenses": [
+      {
+        "label": "n.",
+        "meaning": "推论"
+      },
+      {
+        "label": "n.",
+        "meaning": "推理"
+      },
+      {
+        "label": "n.",
+        "meaning": "论证"
+      },
+      {
+        "label": "词典释义",
+        "meaning": "[化] 推理"
+      },
+      {
+        "label": "词典释义",
+        "meaning": "reason（现在分词） · n. 理由"
+      },
+      {
+        "label": "词典释义",
+        "meaning": "reason（现在分词） · n. 原因"
+      },
+      {
+        "label": "词典释义",
+        "meaning": "reason（现在分词） · n. 理智"
+      }
+    ],
+    "ipa": "/ˈriːzənɪŋ/"
+  },
+  "query": {
+    "forms": [
+      {
+        "word": "query",
+        "label": "名词单数、动词原形",
+        "meaning": "一条询问，或发出查询。"
+      },
+      {
+        "word": "queries",
+        "label": "名词复数、动词第三人称单数",
+        "meaning": "多条询问；或某人、系统进行查询。"
+      },
+      {
+        "word": "queried",
+        "label": "动词过去式、过去分词",
+        "meaning": "已经查询过，或对某事提出过疑问。"
+      },
+      {
+        "word": "querying",
+        "label": "现在分词",
+        "meaning": "正在查询或追问。"
+      }
+    ],
+    "family": [],
+    "senses": [
+      {
+        "label": "用户输入的请求",
+        "register": "名词 · 技术、客服",
+        "meaning": "指用户交给系统的那一句话或那一次提问。视频里的 input query 就是订《哈利·波特》这句请求，是输入，不是智能体内部的推理。",
+        "phrase": "搭配：an input query"
+      },
+      {
+        "label": "一件想问清的事",
+        "register": "名词 · 日常、稍正式",
+        "meaning": "指向对方提出的一个具体问题，邮件和客服里很常见。语气比随口的 question 更像正式询问。",
+        "phrase": "搭配：a query about a bill"
+      },
+      {
+        "label": "查询数据",
+        "register": "动词 · 技术与日常",
+        "meaning": "query a database 指向数据库提交查询，取回符合条件的数据。",
+        "phrase": "搭配：query a database"
+      },
+      {
+        "label": "对……提出疑问",
+        "register": "动词 · 稍正式",
+        "meaning": "对数字、账单或决定的正确性有疑问，因而要求解释。",
+        "phrase": "搭配：query a charge"
+      }
+    ],
+    "sources": [
+      {
+        "label": "随幕离线英汉词库 · 基础数据 ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "senseSources": [
+      {
+        "label": "原视频 3:57 · query",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=237s"
+      },
+      {
+        "label": "随幕离线英汉词库 · ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "note": "",
+    "dictionarySenses": [
+      {
+        "label": "n.",
+        "meaning": "疑问"
+      },
+      {
+        "label": "n.",
+        "meaning": "疑问号"
+      },
+      {
+        "label": "n.",
+        "meaning": "质问"
+      },
+      {
+        "label": "n.",
+        "meaning": "查询"
+      },
+      {
+        "label": "v.",
+        "meaning": "询问"
+      },
+      {
+        "label": "v.",
+        "meaning": "质问"
+      },
+      {
+        "label": "词典释义",
+        "meaning": "[计] 查询"
+      }
+    ],
+    "ipa": "/ˈkwɪri/"
+  },
+  "arguments": {
+    "forms": [
+      {
+        "word": "argument",
+        "label": "名词单数",
+        "meaning": "一次争吵、一条论据，或一个参数。"
+      },
+      {
+        "word": "arguments",
+        "label": "名词复数",
+        "meaning": "多次争吵、多条论据，或一组参数。"
+      }
+    ],
+    "family": [
+      {
+        "word": "argue",
+        "label": "动词",
+        "meaning": "争吵，或摆出理由支持某种看法。"
+      },
+      {
+        "word": "argumentative",
+        "label": "形容词",
+        "meaning": "好争辩的。"
+      }
+    ],
+    "senses": [
+      {
+        "label": "调用时传入的参数",
+        "register": "名词 · 技术",
+        "meaning": "指调用某个工具或函数时一并传进去的值。视频里它们跟在 tool calls 后面，是每次调用所带的参数，例如书名这类字段。",
+        "phrase": "搭配：tool calls with their arguments"
+      },
+      {
+        "label": "争论、争吵",
+        "register": "名词 · 日常",
+        "meaning": "指双方争执这件事本身。have an argument 是吵了一架，对象是人，不是一条理由，也不是程序参数。",
+        "phrase": "搭配：have an argument"
+      },
+      {
+        "label": "论据",
+        "register": "名词 · 讨论、书面",
+        "meaning": "指用来支持或反对某个看法的理由。常成组出现，所以多用复数。",
+        "phrase": "搭配：arguments for and against"
+      }
+    ],
+    "sources": [
+      {
+        "label": "随幕离线英汉词库 · 基础数据 ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "senseSources": [
+      {
+        "label": "原视频 4:34 · arguments",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=274s"
+      },
+      {
+        "label": "随幕离线英汉词库 · ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "note": "",
+    "headword": "argument",
+    "headwordIpa": "/ˈɑɹɡjəmənt/",
+    "dictionarySenses": [
+      {
+        "label": "n.",
+        "meaning": "争论"
+      },
+      {
+        "label": "n.",
+        "meaning": "论证"
+      },
+      {
+        "label": "n.",
+        "meaning": "论据"
+      },
+      {
+        "label": "n.",
+        "meaning": "自变量"
+      },
+      {
+        "label": "词典释义",
+        "meaning": "[计] 参数"
+      }
+    ],
+    "ipa": "/ˈɑrɡjəmənts/"
+  },
+  "set": {
+    "ipa": "/sɛt/",
+    "senses": [
+      {
+        "label": "动词",
+        "register": "动词",
+        "meaning": "这里指事先决定并明确规定。"
+      }
+    ],
+    "forms": [
+      {
+        "word": "set",
+        "label": "原形／过去式／过去分词",
+        "meaning": "这里指事先决定并明确规定。"
+      },
+      {
+        "word": "sets",
+        "label": "第三人称单数",
+        "meaning": "这里指事先决定并明确规定。"
+      },
+      {
+        "word": "setting",
+        "label": "现在分词",
+        "meaning": "这里指事先决定并明确规定。"
+      }
+    ],
+    "family": [],
+    "sources": [
+      {
+        "label": "Google Cloud Tech · 5:16",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=316s"
+      }
+    ],
+    "senseSources": [
+      {
+        "label": "Google Cloud Tech · 5:16",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=316s"
+      }
+    ]
+  },
+  "the": {
+    "ipa": "/ðə/",
+    "senses": [
+      {
+        "label": "冠词",
+        "register": "冠词",
+        "meaning": "特指对话双方正在讨论的事物。"
+      }
+    ],
+    "forms": [
+      {
+        "word": "the",
+        "label": "冠词",
+        "meaning": "特指对话双方正在讨论的事物。"
+      }
+    ],
+    "family": [],
+    "sources": [
+      {
+        "label": "Google Cloud Tech · 5:16",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=316s"
+      }
+    ],
+    "senseSources": [
+      {
+        "label": "Google Cloud Tech · 5:16",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=316s"
+      }
+    ]
+  },
+  "criteria": {
+    "forms": [
+      {
+        "word": "criteria",
+        "label": "名词复数",
+        "meaning": "多条标准。本视频问的就是这些标准怎么定。"
+      },
+      {
+        "word": "criterion",
+        "label": "名词单数",
+        "meaning": "单独一条标准。数量是一个时用 a criterion。"
+      }
+    ],
+    "family": [],
+    "senses": [
+      {
+        "label": "一组评判标准",
+        "register": "名词复数 · 日常、评测",
+        "meaning": "用来作判断或决定的一组标准。criteria 是复数，单独一条用 criterion。本片问的是凭哪些标准判断智能体是否通过测试。",
+        "phrase": "搭配：set the criteria · meet the criteria · 自拟：The job ad lists three hiring criteria."
+      }
+    ],
+    "sources": [
+      {
+        "label": "随幕离线英汉词库 · 基础数据 ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "senseSources": [
+      {
+        "label": "原视频 5:16 · criteria",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=316s"
+      },
+      {
+        "label": "随幕离线英汉词库 · ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "note": "",
+    "headword": "criterion",
+    "headwordIpa": "/kɹaɪˈtɪɹiən/",
+    "dictionarySenses": [
+      {
+        "label": "n.",
+        "meaning": "标准"
+      },
+      {
+        "label": "n.",
+        "meaning": "准则"
+      },
+      {
+        "label": "n.",
+        "meaning": "规范"
+      },
+      {
+        "label": "词典释义",
+        "meaning": "[化] 判据"
+      }
+    ],
+    "ipa": "/kraɪˈtɪriə/"
+  },
+  "metrics": {
+    "forms": [
+      {
+        "word": "metrics",
+        "label": "名词复数",
+        "meaning": "一组指标。本视频一次介绍两个。"
+      },
+      {
+        "word": "metric",
+        "label": "对应的单数",
+        "meaning": "其中一项。the first metric 是两者里的第一个。"
+      }
+    ],
+    "family": [],
+    "senses": [
+      {
+        "label": "多项指标",
+        "register": "名词复数 · 评测、数据",
+        "meaning": "metric 的复数，指同时拿出的一组指标。本视频是 ADK 自带的两个：工具调用轨迹平均分，以及回答匹配分（response match score）。它们用来规定怎样算通过，不是同一个指标的两个名字，也不是矩阵 matrix。",
+        "phrase": "搭配：built-in metrics · two key metrics"
+      }
+    ],
+    "sources": [
+      {
+        "label": "随幕离线英汉词库 · 基础数据 ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "senseSources": [
+      {
+        "label": "ADK 评测标准页",
+        "url": "https://adk.dev/evaluate/criteria/"
+      },
+      {
+        "label": "原视频 5:18 · metrics",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=318s"
+      },
+      {
+        "label": "随幕离线英汉词库 · ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "note": "",
+    "headword": "metric",
+    "headwordIpa": "/ˈmɛtɹɪk/",
+    "dictionarySenses": [
+      {
+        "label": "a.",
+        "meaning": "公尺的"
+      },
+      {
+        "label": "a.",
+        "meaning": "公制的"
+      },
+      {
+        "label": "a.",
+        "meaning": "计量的"
+      },
+      {
+        "label": "词典释义",
+        "meaning": "[医] 测量的"
+      },
+      {
+        "label": "词典释义",
+        "meaning": "[医] 米制的"
+      },
+      {
+        "label": "词典释义",
+        "meaning": "[医] 公制的"
+      }
+    ],
+    "ipa": "/ˈmɛtrɪks/"
+  },
+  "metric": {
+    "forms": [
+      {
+        "word": "metric",
+        "label": "名词单数；形容词",
+        "meaning": "一个指标；作形容词时表示公制的。"
+      },
+      {
+        "word": "metrics",
+        "label": "名词复数",
+        "meaning": "两项或更多指标。说一个时用 a metric。"
+      }
+    ],
+    "family": [],
+    "senses": [
+      {
+        "label": "一项指标",
+        "register": "名词 · 评测、数据",
+        "meaning": "可以用来衡量某件事的一个指标。本句后面给出了指标的名字：工具调用轨迹平均分，用它比较实际和预期的工具调用。",
+        "phrase": "搭配：the first metric · a performance metric"
+      },
+      {
+        "label": "公制的",
+        "register": "形容词 · 日常",
+        "meaning": "用米、千克这一套单位，和英寸、磅那一套相对。这里不作“指标”讲。",
+        "phrase": "搭配：the metric system · 自拟：This scale can switch to metric units."
+      }
+    ],
+    "sources": [
+      {
+        "label": "随幕离线英汉词库 · 基础数据 ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "senseSources": [
+      {
+        "label": "ADK 评测标准：轨迹分与回答分",
+        "url": "https://adk.dev/evaluate/criteria/"
+      },
+      {
+        "label": "原视频 5:27 · metric",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=327s"
+      },
+      {
+        "label": "随幕离线英汉词库 · ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "note": "",
+    "dictionarySenses": [
+      {
+        "label": "a.",
+        "meaning": "公尺的"
+      },
+      {
+        "label": "a.",
+        "meaning": "公制的"
+      },
+      {
+        "label": "a.",
+        "meaning": "计量的"
+      },
+      {
+        "label": "词典释义",
+        "meaning": "[医] 测量的"
+      },
+      {
+        "label": "词典释义",
+        "meaning": "[医] 米制的"
+      },
+      {
+        "label": "词典释义",
+        "meaning": "[医] 公制的"
+      }
+    ],
+    "ipa": "/ˈmɛtrɪk/"
+  },
+  "threshold": {
+    "forms": [
+      {
+        "word": "threshold",
+        "label": "名词单数",
+        "meaning": "一道门槛，或一条阈值。"
+      },
+      {
+        "word": "thresholds",
+        "label": "名词复数",
+        "meaning": "多条阈值。轨迹分和回答分可以各设一条。"
+      }
+    ],
+    "family": [],
+    "senses": [
+      {
+        "label": "阈值、通过线",
+        "register": "名词 · 通用",
+        "meaning": "一个分界数字，达到才触发或才算通过。本视频的分数在 0 到 1。6:00 是给工具调用轨迹平均分设线：1 表示必须完全一致，0 表示完全不同也能过。6:28 是另一处，给回答匹配分另选一条线，好容许说法不完全一样。",
+        "phrase": "搭配：set the threshold · between zero and one"
+      },
+      {
+        "label": "门槛、门口",
+        "register": "名词 · 日常、书面",
+        "meaning": "门口地面的横档，也可用来指门口这个位置。",
+        "phrase": "自拟：The child paused on the threshold."
+      },
+      {
+        "label": "即将迎来……的时候",
+        "register": "名词 · 比喻",
+        "meaning": "on the threshold of something 形容距离一个新阶段只有一步。",
+        "phrase": "搭配：on the threshold of a new era"
+      }
+    ],
+    "sources": [
+      {
+        "label": "随幕离线英汉词库 · 基础数据 ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "senseSources": [
+      {
+        "label": "原视频 6:00 · threshold",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=360s"
+      },
+      {
+        "label": "随幕离线英汉词库 · ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      },
+      {
+        "label": "Google ADK · 评估指标",
+        "url": "https://adk.dev/evaluate/criteria/"
+      }
+    ],
+    "note": "",
+    "dictionarySenses": [
+      {
+        "label": "n.",
+        "meaning": "门槛"
+      },
+      {
+        "label": "n.",
+        "meaning": "入口"
+      },
+      {
+        "label": "n.",
+        "meaning": "开端"
+      },
+      {
+        "label": "n.",
+        "meaning": "阈"
+      },
+      {
+        "label": "词典释义",
+        "meaning": "[计] 阈"
+      },
+      {
+        "label": "词典释义",
+        "meaning": "[计] 阈值"
+      }
+    ],
+    "ipa": "/ˈθrɛʃhoʊld/"
+  },
+  "word": {
+    "ipa": "/wɝd/",
+    "senses": [
+      {
+        "label": "名词",
+        "register": "名词",
+        "meaning": "一个词，在这里表示比较文本的单位。"
+      }
+    ],
+    "forms": [
+      {
+        "word": "word",
+        "label": "单数",
+        "meaning": "一个词，在这里表示比较文本的单位。"
+      },
+      {
+        "word": "words",
+        "label": "复数",
+        "meaning": "一个词，在这里表示比较文本的单位。"
+      }
+    ],
+    "family": [],
+    "sources": [
+      {
+        "label": "Google Cloud Tech · 6:22",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=382s"
+      }
+    ],
+    "senseSources": [
+      {
+        "label": "Google Cloud Tech · 6:22",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=382s"
+      }
+    ]
+  },
+  "overlap": {
+    "forms": [
+      {
+        "word": "overlap",
+        "label": "动词原形；名词单数",
+        "meaning": "动词表示发生重叠；名词表示一处重叠，如 word overlap。"
+      },
+      {
+        "word": "overlaps",
+        "label": "动词第三人称单数；名词复数",
+        "meaning": "某处与另一处重叠，或好几处重叠。"
+      },
+      {
+        "word": "overlapped",
+        "label": "过去式、过去分词",
+        "meaning": "已经重叠过。"
+      },
+      {
+        "word": "overlapping",
+        "label": "现在分词；形容词",
+        "meaning": "正在交叉的。overlapping topics 是内容有交叉的题目。"
+      }
+    ],
+    "family": [],
+    "senses": [
+      {
+        "label": "用词重合",
+        "register": "名词 · 文本比较",
+        "meaning": "比较两段话时，看相同的词有多少。本视频用 ROUGE-1，按单个词算 word overlap，再把查准率和查全率合成 0 到 1 的分数。这里比的是最终回答，不是工具调用顺序。",
+        "phrase": "搭配：word overlap · check the word overlap"
+      },
+      {
+        "label": "部分叠到一起",
+        "register": "动词 · 日常",
+        "meaning": "两段时间、两块区域或两组事物有一部分叠合。常接 with，对象是彼此重叠的双方。",
+        "phrase": "搭配：overlap with · 自拟：Her shift overlaps with mine by one hour."
+      },
+      {
+        "label": "重叠的那一部分",
+        "register": "名词 · 日常",
+        "meaning": "已经叠在一起的那一段或那一块。常说 an overlap，或 an overlap between 双方。",
+        "phrase": "搭配：an overlap between · 自拟：There is a small overlap between the two guest lists."
+      }
+    ],
+    "sources": [
+      {
+        "label": "随幕离线英汉词库 · 基础数据 ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "senseSources": [
+      {
+        "label": "ADK 评测标准说明",
+        "url": "https://adk.dev/evaluate/criteria/"
+      },
+      {
+        "label": "原视频 6:16 · overlap",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=376s"
+      },
+      {
+        "label": "随幕离线英汉词库 · ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "note": "",
+    "dictionarySenses": [
+      {
+        "label": "n.",
+        "meaning": "重叠"
+      },
+      {
+        "label": "n.",
+        "meaning": "重复"
+      },
+      {
+        "label": "n.",
+        "meaning": "部分的同时发生"
+      },
+      {
+        "label": "vt.",
+        "meaning": "重叠"
+      },
+      {
+        "label": "vt.",
+        "meaning": "重复"
+      },
+      {
+        "label": "vt.",
+        "meaning": "与...同时发生"
+      },
+      {
+        "label": "vi.",
+        "meaning": "迭盖"
+      },
+      {
+        "label": "vi.",
+        "meaning": "部分的同时发生"
+      },
+      {
+        "label": "词典释义",
+        "meaning": "[计] 重叠"
+      }
+    ],
+    "ipa": "/ˈoʊvərlæp/"
+  },
+  "nondeterministic": {
+    "forms": [
+      {
+        "word": "nondeterministic",
+        "label": "形容词",
+        "meaning": "可放在名词前，或用在 are 后面作表语；没有常规复数变化。"
+      }
+    ],
+    "family": [
+      {
+        "word": "nondeterminism",
+        "label": "名词",
+        "meaning": "非确定性，指结果并不唯一这件事。"
+      },
+      {
+        "word": "nondeterministically",
+        "label": "副词",
+        "meaning": "以结果不固定的方式运行或变化。"
+      }
+    ],
+    "senses": [
+      {
+        "label": "非确定性的",
+        "register": "形容词 · 技术、一般论述",
+        "meaning": "即使输入相同，系统也可能选用不同工具、走不同步骤或给出不同回答。这个词描述结果能否唯一确定。",
+        "phrase": "搭配：nondeterministic behavior"
+      }
+    ],
+    "sources": [
+      {
+        "label": "随幕离线英汉词库 · 基础数据 ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "senseSources": [
+      {
+        "label": "原视频 6:41 · nondeterministic",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=401s"
+      },
+      {
+        "label": "随幕离线英汉词库 · ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "note": "",
+    "dictionarySenses": [
+      {
+        "label": "词典释义",
+        "meaning": "非定常的"
+      },
+      {
+        "label": "词典释义",
+        "meaning": "非确定的"
+      }
+    ],
+    "ipa": "/ˌnɑndɪˌtɝməˈnɪstɪk/"
+  },
+  "episode": {
+    "forms": [
+      {
+        "word": "episode",
+        "label": "名词单数",
+        "meaning": "一集节目，或一次经历、一阵发作。"
+      },
+      {
+        "word": "episodes",
+        "label": "名词复数",
+        "meaning": "好几集，或好几次这样的经历、发作。"
+      }
+    ],
+    "family": [
+      {
+        "word": "episodic",
+        "label": "形容词",
+        "meaning": "分成一集一集的；也可说病情断断续续发作。"
+      }
+    ],
+    "senses": [
+      {
+        "label": "一集",
+        "register": "名词 · 日常、影视",
+        "meaning": "电视剧、播客或系列视频中单独的一集。the last episode 是上一集，today's episode 是正在看的这一集，两者不是同一集。",
+        "phrase": "搭配：the last episode · today's episode · the next episode"
+      },
+      {
+        "label": "一段经历、一个插曲",
+        "register": "名词 · 叙事",
+        "meaning": "一段较长的经历里，可以单独拿出来讲的事件。",
+        "phrase": "搭配：an episode in her life"
+      },
+      {
+        "label": "一次发作",
+        "register": "名词 · 医学",
+        "meaning": "某种症状持续出现的一段时间，例如突然感到眩晕的那一阵。",
+        "phrase": "搭配：an episode of dizziness"
+      }
+    ],
+    "sources": [
+      {
+        "label": "随幕离线英汉词库 · 基础数据 ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "senseSources": [
+      {
+        "label": "原视频 10:08 · episode",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=608s"
+      },
+      {
+        "label": "随幕离线英汉词库 · ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "note": "",
+    "dictionarySenses": [
+      {
+        "label": "n.",
+        "meaning": "插曲"
+      },
+      {
+        "label": "n.",
+        "meaning": "插话"
+      },
+      {
+        "label": "n.",
+        "meaning": "有趣的事件"
+      },
+      {
+        "label": "n.",
+        "meaning": "一段情节"
+      },
+      {
+        "label": "词典释义",
+        "meaning": "[医] 插话"
+      },
+      {
+        "label": "词典释义",
+        "meaning": "[医] 插曲"
+      },
+      {
+        "label": "词典释义",
+        "meaning": "[医] 发作"
+      }
+    ],
+    "ipa": "/ˈɛpɪsoʊd/"
+  },
+  "testing": {
+    "ipa": "/ˈtɛstɪŋ/",
+    "senses": [
+      {
+        "label": "名词",
+        "register": "名词",
+        "meaning": "为检查行为是否符合预期而进行的测试活动。"
+      }
+    ],
+    "forms": [
+      {
+        "word": "testing",
+        "label": "名词",
+        "meaning": "为检查行为是否符合预期而进行的测试活动。"
+      }
+    ],
+    "family": [],
+    "sources": [
+      {
+        "label": "Google Cloud Tech · 10:25",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=625s"
+      }
+    ],
+    "senseSources": [
+      {
+        "label": "Google Cloud Tech · 10:25",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=625s"
+      }
+    ]
+  },
+  "pyramid": {
+    "forms": [
+      {
+        "word": "pyramid",
+        "label": "名词单数",
+        "meaning": "一座金字塔，或一个金字塔式模型。"
+      },
+      {
+        "word": "pyramids",
+        "label": "名词复数",
+        "meaning": "多座金字塔，或几种金字塔模型。"
+      }
+    ],
+    "family": [
+      {
+        "word": "pyramidal",
+        "label": "形容词",
+        "meaning": "金字塔形的，或按金字塔式分层的。"
+      }
+    ],
+    "senses": [
+      {
+        "label": "分层金字塔",
+        "register": "名词 · 比喻、专业",
+        "meaning": "把一类事情分成下宽上窄的几层。testing pyramid 是测试金字塔：底层数量多、又快又便宜，往上更少、更慢、更贵。food pyramid 是食物金字塔，表示各类食物宜占多少。",
+        "phrase": "搭配：a testing pyramid · the food pyramid"
+      },
+      {
+        "label": "金字塔",
+        "register": "名词 · 日常、历史",
+        "meaning": "指金字塔形的建筑物，常见于介绍古埃及的语境；几何学里也指底面为多边形、各侧面汇于顶点的棱锥。",
+        "phrase": "搭配：the Great Pyramid · the pyramids of Egypt"
+      },
+      {
+        "label": "pyramid scheme（金字塔骗局）",
+        "register": "名词 · 新闻、法律",
+        "meaning": "pyramid scheme 靠不断拉新人把钱送给上层，不是建筑，也不是测试分层。",
+        "phrase": "搭配：a pyramid scheme"
+      }
+    ],
+    "sources": [
+      {
+        "label": "随幕离线英汉词库 · 基础数据 ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "senseSources": [
+      {
+        "label": "原视频 10:17 · pyramid",
+        "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA&t=617s"
+      },
+      {
+        "label": "随幕离线英汉词库 · ECDICT",
+        "url": "https://github.com/skywind3000/ECDICT"
+      }
+    ],
+    "note": "",
+    "dictionarySenses": [
+      {
+        "label": "n.",
+        "meaning": "角锥"
+      },
+      {
+        "label": "n.",
+        "meaning": "金字塔"
+      },
+      {
+        "label": "v.",
+        "meaning": "(使)成金字塔状"
+      },
+      {
+        "label": "v.",
+        "meaning": "(使)渐增"
+      },
+      {
+        "label": "v.",
+        "meaning": "(使)上涨"
+      }
+    ],
+    "ipa": "/ˈpɪrəmɪd/"
+  }
+}

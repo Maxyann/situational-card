@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Situational Card</title>
+<link rel="stylesheet" href="/scene-cards/style.css">
+<link rel="stylesheet" href="/scene-cards/theme.css">
+<link rel="stylesheet" href="/scene-cards/practice.css">
+<link rel="stylesheet" href="/scene-cards/scene-back.css">
+<link rel="stylesheet" href="/scene-cards/word-back.css">
+<script src="/scene-cards/theme.js"></script>
+<script src="/scene-cards/app.js" defer></script>
+<script src="/scene-cards/practice.js" defer></script>
+<script src="/scene-cards/scene-back.js" defer></script>
+<script src="/scene-cards/word-back.js" defer></script>
+</head>
+<body>
+<header class="mast"><div class="wrap mast-in">
+  <div class="brand"><span lang="en">Situational Card</span></div>
+  <nav class="mast-actions" aria-label="Browse mode">
+    <a id="browse-video" class="browse-mode" href="?mode=video">By Video</a>
+    <a id="browse-time" class="browse-mode" href="?mode=time">By Time</a>
+  </nav>
+  <button type="button" id="list-open" class="list-open" aria-label="Scene List" aria-haspopup="dialog" aria-controls="directory" title="Scene List" hidden>
+    <svg class="control-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" aria-hidden="true"><path d="M2 4h1m3 0h8M2 8h1m3 0h8M2 12h1m3 0h8"/></svg>
+    <span>Scene List</span>
+  </button>
+  <button type="button" id="appearance" aria-label="Dark mode" aria-pressed="false" title="Switch to dark mode">
+    <svg class="control-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <g class="sun"><circle cx="8" cy="8" r="3"/><path d="M8 1v1.5m0 11V15M1 8h1.5m11 0H15M3 3l1.1 1.1m7.8 7.8L13 13M3 13l1.1-1.1m7.8-7.8L13 3"/></g>
+      <path class="moon" d="M13.6 9.9A6 6 0 0 1 6.1 2.4a6 6 0 1 0 7.5 7.5Z"/>
+    </svg>
+  </button>
+</div></header>
+<main class="wrap">
+  <div class="heading">
+    <h1 id="title">Video Library</h1>
+    <div class="heading-actions">
+      <p id="summary" hidden></p>
+      <div class="browse-controls" id="browse-controls" hidden>
+        <details class="sort-control" id="browse-sort" data-order="newest">
+          <summary aria-label="Sort order" title="Sort order">
+            <svg class="control-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path class="sort-newest" d="M4 2.5v11m-2-2 2 2 2-2M8 3.5h6m-6 4h4m-4 4h2"/>
+              <path class="sort-oldest" d="M4 13.5v-11m-2 2 2-2 2 2M8 3.5h6m-6 4h4m-4 4h2"/>
+              <path class="sort-count" d="M2 3.5h12m-12 4h9m-9 4h6"/>
+            </svg>
+            <svg class="control-icon sort-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+          </summary>
+          <div class="sort-options" role="group" aria-label="Sort options">
+            <button type="button" data-order="newest" aria-pressed="true">Newest saved first</button>
+            <button type="button" data-order="oldest" aria-pressed="false">Oldest saved first</button>
+            <button type="button" data-order="count" id="count-option" aria-pressed="false">Most cards first</button>
+          </div>
+        </details>
+      </div>
+    </div>
+  </div>
+  <p id="notice" role="status"></p>
+  <ul id="video-library" class="video-library" aria-labelledby="title" hidden></ul>
+  <div id="study" hidden>
+    <div class="scene-reading">
+      <div class="scene-meta">
+        <a id="time" target="_blank" rel="noopener noreferrer" title="Watch this moment on YouTube"></a>
+        <span id="position">— / —</span>
+      </div>
+      <p id="media-feedback" role="status"></p>
+      <div class="scene-stage" id="scene-stage">
+        <button type="button" class="scene-preview prev-preview" id="prev-preview" title="Previous scene" data-step="-1" hidden>
+          <img id="prev-preview-frame" class="preview-frame" alt="">
+        </button>
+        <article id="scene-card" class="scene-card" oai-annotation-container aria-label="Scene card">
+          <figure class="screen">
+            <button type="button" id="picture" oai-annotatable="Scene snapshot" aria-label="Play original audio" aria-keyshortcuts="Space"><img id="frame" alt="Frame from the original video"></button>
+            <figcaption class="caption-track"><p class="quote" id="quote" lang="en" oai-annotatable="Original subtitle" title="Select the subtitle to hear it or a highlighted term to open its card"></p></figcaption>
+          </figure>
+          <div id="hints" class="hint-island hints-obscured">
+            <div class="hint-body" id="hint-body" inert>
+              <p id="translation" lang="zh-CN"></p>
+              <section id="scene-analysis" class="reading-section" aria-labelledby="parts-title" tabindex="0" hidden>
+                <h2 id="parts-title">Sentence Breakdown</h2>
+                <dl id="expression-parts"></dl>
+              </section>
+            </div>
+            <button type="button" id="hints-visibility" aria-controls="hint-body" aria-expanded="false" aria-label="Show translation and breakdown" hidden></button>
+          </div>
+        </article>
+        <button type="button" class="scene-preview next-preview" id="next-preview" title="Next scene" data-step="1" hidden>
+          <img id="preview-frame" class="preview-frame" alt="">
+        </button>
+      </div>
+    </div>
+  </div>
+</main>
+<dialog id="vocabulary-card" class="vocabulary-card" aria-label="Vocabulary card" oai-annotation-container>
+      <header class="vocab-head">
+        <div>
+          <button type="button" id="back-to-expression" hidden>← Back to expression</button>
+          <h2 id="term" lang="en" tabindex="-1"></h2><span id="ipa" lang="en"></span>
+        </div>
+        <button id="hide-word" class="close" type="button" aria-label="Close vocabulary card" title="Close vocabulary card">×</button>
+      </header>
+      <div id="vocab-tabs" class="vocab-tabs" role="tablist" aria-label="Vocabulary details">
+        <button type="button" role="tab" id="tab-context" aria-controls="panel-context" aria-selected="true" autofocus>Context</button>
+        <button type="button" role="tab" id="tab-senses" aria-controls="panel-senses" aria-selected="false" tabindex="-1">Usage</button>
+        <button type="button" role="tab" id="tab-family" aria-controls="panel-family" aria-selected="false" tabindex="-1">Family</button>
+        <button type="button" role="tab" id="tab-notes" aria-controls="panel-notes" aria-selected="false" tabindex="-1">Notes</button>
+      </div>
+      <section class="vocab-pane" role="tabpanel" id="panel-context" aria-labelledby="tab-context" tabindex="0">
+        <div id="word-contexts"></div><p id="word-media-feedback" role="status"></p>
+      </section>
+      <section class="vocab-pane" role="tabpanel" id="panel-senses" aria-labelledby="tab-senses" tabindex="0" hidden>
+        <h3 id="sense-headword" hidden></h3>
+        <dl id="sense-list"></dl><p id="missing-senses" hidden>No usage notes yet.</p>
+        <details id="dictionary-detail" hidden><summary>Local Dictionary Definitions</summary><dl id="dictionary-list"></dl></details>
+        <div id="sense-sources" class="sources"></div>
+      </section>
+      <section class="vocab-pane" role="tabpanel" id="panel-family" aria-labelledby="tab-family" tabindex="0" hidden>
+        <dl id="family"></dl><p id="lex-note" class="lex-note"></p>
+        <details id="word-forms"><summary>Word Forms <span class="expand" aria-hidden="true"></span></summary><dl id="forms"></dl></details>
+        <div id="family-sources" class="sources"></div>
+      </section>
+      <section class="vocab-pane" role="tabpanel" id="panel-notes" aria-labelledby="tab-notes" tabindex="0" hidden>
+        <form id="note-form">
+          <textarea id="word-note" aria-label="Vocabulary note" maxlength="64000" placeholder="Write what it means to you, or try using it in a sentence." disabled></textarea>
+          <div id="note-conflict" hidden><h3>Saved Version</h3><p id="note-other"></p><button type="button" id="use-other">Use Saved Version</button></div>
+          <div class="note-actions"><span id="note-status" role="status"></span>
+            <button type="button" id="retry-note" hidden>Reload Note</button><button type="submit" id="save-note" disabled>Save Note</button>
+          </div>
+        </form>
+      </section>
+</dialog>
+<dialog id="directory" aria-labelledby="directory-heading"><div class="dialog-head"><h2 id="directory-heading">This Video</h2><button type="button" class="close" id="list-close" aria-label="Close scene list">×</button></div>
+<p class="directory-sort" id="directory-sort"></p><div id="entries"></div></dialog>
+<audio id="audio" preload="none"></audio>
+<audio id="context-audio" preload="none"></audio>
+</body></html>

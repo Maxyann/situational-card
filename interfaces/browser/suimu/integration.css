@@ -1,0 +1,67 @@
+/* Keep YouTube's player and recommendations in their original DOM positions. */
+[data-yt-lyrics-split] {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) clamp(180px, 31%, 360px) !important;
+  column-gap: clamp(8px, 1.3vw, 20px) !important;
+  align-items: start !important;
+  box-sizing: border-box !important;
+}
+[data-yt-lyrics-split] > [data-yt-lyrics-video-slot] {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  min-width: 0 !important;
+  width: 100% !important;
+}
+#yt-lyrics-sidebar {
+  --ytls-outer-gap: 8px;
+  margin-block: var(--ytls-outer-gap);
+  height: calc(var(--ytls-height, clamp(280px, 53vh, 650px)) - 2 * var(--ytls-outer-gap));
+}
+[data-yt-lyrics-split] > #yt-lyrics-sidebar {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  min-width: 0 !important;
+  align-self: start !important;
+}
+/* YouTube absolutely positions its theater player inside this grid cell. */
+#full-bleed-container[data-yt-lyrics-split] {
+  grid-template-rows: minmax(0, 1fr) !important;
+}
+#full-bleed-container[data-yt-lyrics-split] > [data-yt-lyrics-video-slot],
+#full-bleed-container[data-yt-lyrics-split] > #yt-lyrics-sidebar {
+  align-self: stretch !important;
+  min-height: 0 !important;
+}
+#full-bleed-container[data-yt-lyrics-split] > [data-yt-lyrics-video-slot] { height: 100% !important; }
+#full-bleed-container[data-yt-lyrics-split] > #yt-lyrics-sidebar { height: auto !important; }
+#yt-lyrics-toggle[hidden], #yt-lyrics-sidebar[hidden] { display: none !important; }
+/* A watch page can retain markup from before the extension was reloaded. */
+#yt-lyrics-sidebar > .ytls-lesson-provider { display: none !important; }
+#yt-lyrics-sidebar[data-yt-lyrics-column] { margin-block-end: calc(16px + var(--ytls-outer-gap)); }
+#yt-lyrics-toggle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  background: transparent;
+  border: 0;
+  color: #fff;
+  cursor: pointer;
+  vertical-align: top;
+}
+#yt-lyrics-toggle svg { width: 24px; height: 24px; flex: none; }
+#yt-lyrics-toggle:focus-visible { outline: 2px solid #fff; outline-offset: -3px; }
+@media (max-width: 580px) {
+  [data-yt-lyrics-split] { grid-template-columns: minmax(0, 1fr) minmax(108px, 34%) !important; }
+}
+
+.ytls-line::highlight(suimu-saved-vocabulary) {
+  text-decoration: underline;
+  text-decoration-color: #4c76c1;
+  background-color: rgba(85, 126, 201, 0.09);
+}
+html[dark] .ytls-line::highlight(suimu-saved-vocabulary) {
+  text-decoration-color: #a7c2ff;
+  background-color: rgba(166, 194, 255, 0.12);
+}

@@ -1,0 +1,55 @@
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #131416;
+  --surface: #202124;
+  --soft-surface: #292b2e;
+  --control: #2d2f33;
+  --ink: #ececea;
+  --muted: #b6b7bb;
+  --line: #424448;
+  --control-line: #727478;
+  --card-edge: var(--control-line);
+  --accent: #e4e4e2;
+  --accent-hover: #fff;
+  --focus: #c6d7ff;
+  --tint: #383b40;
+  --mark-bg: #494d54;
+  --mark-hover: #5d626b;
+  --mark-ink: #fafafa;
+  --hint-veil: rgb(32 33 36 / 78%);
+  background-color: var(--paper);
+}
+#appearance {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--control-line);
+  border-radius: 5px;
+  background: var(--control);
+  color: var(--ink);
+}
+#appearance:hover { background: var(--tint); border-color: var(--muted); }
+#appearance .moon, :root[data-theme="dark"] #appearance .sun { display: none; }
+:root[data-theme="dark"] #appearance .moon { display: inline; }
+:root[data-theme="dark"] .mark[aria-pressed="true"],
+:root[data-theme="dark"] #save-note { color: var(--paper); background: var(--accent); }
+:root[data-theme="dark"] :is(#word-note, .practice-editor input, .practice-editor textarea) {
+  color: var(--ink);
+  background: var(--paper);
+  border-color: var(--control-line);
+  caret-color: var(--ink);
+}
+:root[data-theme="dark"] :is(#word-note, .practice-editor input, .practice-editor textarea)::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+:root[data-theme="dark"] :is(#vocabulary-card, #directory)::backdrop {
+  background-color: rgb(0 0 0 / 68%);
+}
+:root[data-theme="dark"] :is(#vocabulary-card, #directory, .sort-options) {
+  box-shadow: 0 14px 46px rgb(0 0 0 / 42%);
+}
+:root[data-theme="dark"] .scene-card { box-shadow: 0 4px 20px rgb(0 0 0 / 32%); }

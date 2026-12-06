@@ -1,0 +1,71 @@
+{
+  "sample-vuBvf7ZRKTA-180399/caption": {
+    "quote": "We have Tier 2: a trajectory-level integration test.",
+    "translation": "第二层是检查执行轨迹的集成测试。",
+    "lemma": "trajectory"
+  },
+  "sample-vuBvf7ZRKTA-182800/caption": {
+    "quote": "It checks capability and reasoning.",
+    "translation": "这项测试检查智能体能做什么，以及它如何推理。",
+    "lemma": "reasoning"
+  },
+  "sample-vuBvf7ZRKTA-242418/caption": {
+    "quote": "So if a user has an input query, “Order this book, Harry Potter, for me,” you will first check the local library and then check the bookstore.",
+    "translation": "比如，用户输入请求“帮我订这本《哈利·波特》”，你会先查本地图书馆，再查书店。",
+    "lemma": "query"
+  },
+  "sample-vuBvf7ZRKTA-279040/caption": {
+    "quote": "And this includes, first of all, the sequence of tool calls with their arguments, and, and secondly, the intermediate steps and reasoning.",
+    "translation": "这首先包括工具调用的顺序及其参数，其次还包括中间步骤和推理。",
+    "lemma": "argument"
+  },
+  "sample-vuBvf7ZRKTA-311600/caption": {
+    "quote": "So now we need to measure the trajectory and the final answer.",
+    "translation": "所以现在，我们要衡量智能体的执行轨迹和最终答案。",
+    "lemma": "trajectory"
+  },
+  "sample-vuBvf7ZRKTA-316320/caption": {
+    "quote": "But how to set the criteria?",
+    "translation": "那这些标准要怎么定？",
+    "lemma": "criterion"
+  },
+  "sample-vuBvf7ZRKTA-321679/caption": {
+    "quote": "And here we introduce two key ADK built-in metrics.",
+    "translation": "这里介绍 ADK 自带的两个关键指标。",
+    "lemma": "metric",
+    "displayTerm": "metrics",
+    "gloss": "多项指标"
+  },
+  "sample-vuBvf7ZRKTA-327440/caption": {
+    "quote": "And the first metric is the tool trajectory average score.",
+    "translation": "第一个指标是工具调用轨迹平均分。",
+    "lemma": "metric",
+    "displayTerm": "metric",
+    "gloss": "一项指标"
+  },
+  "sample-vuBvf7ZRKTA-366068/caption": {
+    "quote": "So when we use it, uh, we need to set the threshold between zero and one.",
+    "translation": "所以用这个分数时，呃，要把阈值定在 0 和 1 之间。",
+    "lemma": "threshold"
+  },
+  "sample-vuBvf7ZRKTA-382461/caption": {
+    "quote": "Under the hood, we use ROUGE-1 to check the word overlap, which combines the precision and recall into a zero-to-one score.",
+    "translation": "在内部算法里，我们用 ROUGE-1 检查词语重叠，并把查准率和查全率合成一个 0 到 1 的分数。",
+    "lemma": "overlap"
+  },
+  "sample-vuBvf7ZRKTA-403919/caption": {
+    "quote": "Note that agents are nondeterministic.",
+    "translation": "请注意，智能体是非确定性的。",
+    "lemma": "nondeterministic"
+  },
+  "sample-vuBvf7ZRKTA-612448/caption": {
+    "quote": "In the last episode, we explored what traditional way of testing doesn't work for AI agent and what to measure in agents.",
+    "translation": "上一集里，我们探讨了哪些传统测试方法不适用于智能体，以及评估智能体时该衡量哪些方面。",
+    "lemma": "episode"
+  },
+  "sample-vuBvf7ZRKTA-625069/caption": {
+    "quote": "So in today's episode, we make it very practical with a clear testing pyramid and hands-on ADK demos.",
+    "translation": "所以在今天这一集里，我们用清晰的测试金字塔，再加上亲手操作的 ADK 演示，把内容做得非常实用。",
+    "lemma": "pyramid"
+  }
+}

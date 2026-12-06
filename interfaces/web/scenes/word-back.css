@@ -1,0 +1,161 @@
+#vocabulary-card.word-practice-open {
+  width: min(630px, calc(100% - 32px));
+  height: min(560px, calc(100dvh - 48px));
+}
+#vocabulary-card.word-practice-open::backdrop { backdrop-filter: blur(5px); }
+#vocabulary-card.word-practice-open .vocab-head {
+  position: absolute;
+  inset: 10px 12px auto;
+  z-index: 1;
+  align-items: center;
+  padding: 0;
+  pointer-events: none;
+}
+#vocabulary-card.word-practice-open .vocab-head button { pointer-events: auto; }
+#vocabulary-card.word-practice-open .vocab-tabs,
+#vocabulary-card.word-practice-open .vocab-pane,
+#vocabulary-card.word-practice-open #term,
+#vocabulary-card.word-practice-open #ipa { display: none; }
+.word-practice-back {
+  flex: 1;
+  min-height: 0;
+  padding: 20px clamp(12px, 3vw, 18px) 10px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+.word-practice-open:has(#back-to-expression:not([hidden])) .word-practice-back { padding-top: 48px; }
+.word-practice-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) fit-content(68%) minmax(0, 1fr);
+  align-items: center;
+  column-gap: clamp(7px, 2vw, 18px);
+}
+.word-practice-heading .word-practice-icon { justify-self: end; }
+.word-practice-answer {
+  min-width: 0;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  font: 400 clamp(32px, 8vw, 60px)/1.12 var(--sans);
+  letter-spacing: .005em;
+  overflow-wrap: anywhere;
+}
+.word-practice-answer[aria-expanded="false"] span { filter: blur(8px); user-select: none; }
+.word-practice-icon {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink);
+}
+.word-practice-icon svg { width: 80%; height: 80%; }
+.word-practice-icon:hover:enabled { background: var(--soft-surface); }
+.word-practice-icon:disabled { opacity: .35; }
+.word-practice-ipa {
+  margin: 14px 0 16px;
+  color: var(--muted);
+  text-align: center;
+  font-size: 15px;
+  line-height: 20px;
+}
+.word-practice-sources {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(12px, 3vw, 24px);
+}
+.word-practice-sources figure { position: relative; margin: 0; min-width: 0; }
+.word-practice-sources img {
+  display: block;
+  width: min(212px, 46vw);
+  aspect-ratio: 2 / 1;
+  object-fit: contain;
+  background: #191919;
+  border-radius: 3px;
+}
+.word-practice-time {
+  position: absolute;
+  top: 3px;
+  right: 4px;
+  padding: 1px 3px;
+  border-radius: 3px;
+  background: rgb(0 0 0 / 72%);
+  color: white;
+  font-size: 10px;
+  line-height: 1.2;
+}
+.word-practice-quote {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 2px 4px;
+  background: rgb(0 0 0 / 76%);
+  color: white;
+  text-align: center;
+  font: 500 8px/1.2 var(--sans);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+.word-practice-back:has(.word-practice-answer[aria-expanded="false"]) .word-practice-quote,
+.word-practice-quote:empty,
+.word-practice-sources img[hidden] + figcaption .word-practice-quote { display: none; }
+.word-practice-sources img[hidden] + figcaption .word-practice-time {
+  position: static;
+  background: none;
+  color: var(--muted);
+}
+.word-practice-status { margin: 5px 0; text-align: center; font-size: 13px; color: var(--muted); }
+.word-practice-status:empty { display: none; }
+.word-practice-back .practice-editor { margin-top: 14px; gap: 12px; }
+.word-practice-back .practice-editor :is(input, textarea) {
+  border: 1.5px solid var(--muted);
+  padding: 9px 14px;
+}
+.word-practice-back .practice-editor :is(input, textarea)::placeholder { text-align: center; }
+.word-practice-back .practice-editor input {
+  justify-self: center;
+  width: calc(100% - 20px);
+  height: 56px;
+  border-radius: 13px;
+}
+.word-practice-back .practice-editor textarea {
+  --meaning-height: 122px;
+  height: var(--meaning-height);
+  min-height: 72px;
+  border-radius: 24px;
+}
+.word-practice-back .practice-editor textarea:placeholder-shown:not(:focus) {
+  padding-top: calc((var(--meaning-height) - 1.45em - 3px) / 2);
+}
+.word-practice-back .practice-actions { margin: 2px 4px 0; }
+.word-practice-back .practice-actions button {
+  flex: none;
+  width: clamp(68px, 18%, 94px);
+  min-height: 34px;
+  border-color: var(--muted);
+  border-radius: 9px;
+  background: var(--surface);
+  font-size: 15px;
+}
+.word-practice-back .practice-actions button:disabled {
+  color: var(--muted);
+  border-color: var(--control-line);
+  opacity: .8;
+}
+@media (max-height: 600px) {
+  .word-practice-back { padding-top: 12px; }
+  .word-practice-heading { padding-inline: 24px; }
+  .word-practice-answer { font-size: clamp(28px, 6vw, 44px); }
+  .word-practice-ipa { margin-block: 8px; }
+  .word-practice-sources img { width: min(154px, 40vw); }
+  .word-practice-back .practice-editor { margin-top: 10px; gap: 8px; }
+  .word-practice-back .practice-editor input { height: 44px; }
+  .word-practice-back .practice-editor textarea { --meaning-height: 85px; }
+}

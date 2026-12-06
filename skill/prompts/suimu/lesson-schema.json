@@ -1,0 +1,49 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "meaning": {
+      "type": "string"
+    },
+    "chunks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "phrase": {
+            "type": "string"
+          },
+          "explanation": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "phrase",
+          "explanation"
+        ]
+      }
+    },
+    "example": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "english": {
+          "type": "string"
+        },
+        "chinese": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "english",
+        "chinese"
+      ]
+    }
+  },
+  "required": [
+    "meaning",
+    "chunks",
+    "example"
+  ]
+}

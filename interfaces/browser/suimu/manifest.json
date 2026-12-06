@@ -1,0 +1,91 @@
+{
+  "manifest_version": 3,
+  "name": "随幕 · Situational Card (Public)",
+  "version": "1.15.1",
+  "description": "在 YouTube 字幕中查词、重听和收藏原句。连接本机助手后可生成语境翻译、讲解及整片预译。",
+  "minimum_chrome_version": "111",
+  "icons": {
+    "16": "icons/sidebar-16.png",
+    "32": "icons/sidebar-32.png",
+    "48": "icons/sidebar-48.png",
+    "128": "icons/sidebar-128.png"
+  },
+  "action": {
+    "default_title": "显示或收起 YouTube 字幕栏",
+    "default_icon": {
+      "16": "icons/sidebar-16.png",
+      "32": "icons/sidebar-32.png",
+      "48": "icons/sidebar-48.png",
+      "128": "icons/sidebar-128.png"
+    }
+  },
+  "background": {
+    "service_worker": "translation-worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://youtube.com/*"
+      ],
+      "js": [
+        "caption-keys.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://youtube.com/*"
+      ],
+      "js": [
+        "native-transcript.js",
+        "page-bridge.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://youtube.com/*"
+      ],
+      "css": [
+        "panel.css",
+        "lesson-view.css",
+        "word-hover.css",
+        "native-selection.css",
+        "native-saved-words.css",
+        "integration.css",
+        "track-review.css"
+      ],
+      "js": [
+        "caption-source.js",
+        "local-dictionary.js",
+        "translation.js",
+        "context.js",
+        "floating-card.js",
+        "lookup-history.js",
+        "word-hover.js",
+        "lesson-view.js",
+        "sentence-boundaries.js",
+        "sidebar-translation.js",
+        "native-selection.js",
+        "panel.js",
+        "excerpt-player.js",
+        "lesson-session.js",
+        "vocabulary-mark.js",
+        "native-saved-words.js",
+        "batch-review.js",
+        "controller.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "host_permissions": [
+    "https://api.mymemory.translated.net/*"
+  ],
+  "permissions": [
+    "nativeMessaging"
+  ]
+}
